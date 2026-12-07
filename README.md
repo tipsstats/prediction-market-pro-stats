@@ -25,7 +25,7 @@ configs:
 
 Weekly aggregate statistics on sports prediction markets, compiled by [SG Tips (sg.tips)](https://sg.tips/) from public data on Polymarket, Kalshi and SX.
 
-Latest snapshot: 2026-w48 (data as of 2026-11-30T02:41:05Z).
+Latest snapshot: 2026-w49 (data as of 2026-12-07T02:41:04Z).
 
 ## Files
 
