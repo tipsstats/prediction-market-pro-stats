@@ -1,241 +1,241 @@
 as_of_utc,window_days,competition,sport,ranked_pros,rank,pro_display_name,platform,settled_predictions,correct,hit_rate_pct,profile_url
-2026-12-21T02:41:04Z,30,NBA,basketball,556,1,Hard-Ironclad,Polymarket,471,471,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,NBA,basketball,556,2,ARTEM-DZYUBA,Polymarket,166,166,100,https://sg.tips/e/612453
-2026-12-21T02:41:04Z,30,NBA,basketball,556,3,smirk,Polymarket,20,20,100,https://sg.tips/e/2946
-2026-12-21T02:41:04Z,30,NBA,basketball,556,4,Ereviz.eth,Polymarket,653,647,99.1,https://sg.tips/e/601521
-2026-12-21T02:41:04Z,30,NBA,basketball,556,5,Formal-Hygienic,Polymarket,218,214,98.2,https://sg.tips/e/611724
-2026-12-21T02:41:04Z,30,NBA,basketball,556,6,machiand,Kalshi,29,28,96.6,https://sg.tips/e/616832
-2026-12-21T02:41:04Z,30,NBA,basketball,556,7,yeagerist,Polymarket,355,342,96.3,https://sg.tips/e/611989
-2026-12-21T02:41:04Z,30,NBA,basketball,556,8,hard.shade,Kalshi,466,447,95.9,https://sg.tips/e/610516
-2026-12-21T02:41:04Z,30,NBA,basketball,556,9,cdavid,Kalshi,46,44,95.7,https://sg.tips/e/10580966
-2026-12-21T02:41:04Z,30,NBA,basketball,556,10,whynotchocolate,Polymarket,380,362,95.3,https://sg.tips/e/612553
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,1,anonymous wallet,SX,60,60,100,https://sg.tips/e/608476
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,2,rvn017,Polymarket,39,39,100,https://sg.tips/e/600387
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,3,samoel97,Polymarket,36,36,100,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,4,ginolle,Polymarket,26,26,100,https://sg.tips/e/613165
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,5,Sam.Rothstein,Polymarket,25,25,100,https://sg.tips/e/2678
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,6,ztao,Polymarket,23,23,100,https://sg.tips/e/601075
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,7,Reckless-Preservation,Polymarket,21,21,100,https://sg.tips/e/603983
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,8,triunfo.l,Polymarket,277,274,98.9,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,9,bubulina,Polymarket,54,53,98.1,https://sg.tips/e/613253
-2026-12-21T02:41:04Z,30,La Liga,soccer,363,10,d008,Polymarket,39,38,97.4,https://sg.tips/e/602669
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,1,Ereviz.eth,Polymarket,73,73,100,https://sg.tips/e/601521
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,2,anonymous wallet,Polymarket,45,45,100,https://sg.tips/e/3978
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,3,pahan2001,Polymarket,36,36,100,https://sg.tips/e/602914
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,4,anonymous wallet,Polymarket,36,36,100,https://sg.tips/e/611873
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,5,leandroj,Polymarket,29,29,100,https://sg.tips/e/612139
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,6,pxxp,Polymarket,26,26,100,https://sg.tips/e/3261
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,7,Drexxor,Polymarket,25,25,100,https://sg.tips/e/611900
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,8,ehmK,Polymarket,22,22,100,https://sg.tips/e/2507
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,9,brown.wound,Kalshi,20,20,100,https://sg.tips/e/1040
-2026-12-21T02:41:04Z,30,Premier League,soccer,338,10,jiangyingpeng,Polymarket,20,20,100,https://sg.tips/e/608200
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,1,neider21,Polymarket,40,40,100,https://sg.tips/e/612550
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,2,Dennissimo,Polymarket,34,34,100,https://sg.tips/e/604925
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,3,S-Works,Polymarket,30,30,100,https://sg.tips/e/606084
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,4,anonymous wallet,SX,24,24,100,https://sg.tips/e/21645692
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,5,kmak1,Polymarket,22,22,100,https://sg.tips/e/611882
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,6,matsuka,Polymarket,74,73,98.6,https://sg.tips/e/611957
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,7,triunfo.l,Polymarket,251,242,96.4,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,8,OVOXOS,Polymarket,26,25,96.2,https://sg.tips/e/604863
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,9,samoel97,Polymarket,69,66,95.7,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,UEFA Champions League,soccer,333,10,Enraged-Youth,Polymarket,126,118,93.7,https://sg.tips/e/4028
-2026-12-21T02:41:04Z,30,NFL,football,314,1,anonymous wallet,SX,21,21,100,https://sg.tips/e/608489
-2026-12-21T02:41:04Z,30,NFL,football,314,2,machiand,Kalshi,92,90,97.8,https://sg.tips/e/616832
-2026-12-21T02:41:04Z,30,NFL,football,314,3,hard.shade,Kalshi,254,243,95.7,https://sg.tips/e/610516
-2026-12-21T02:41:04Z,30,NFL,football,314,4,thesportsinvestor,Kalshi,85,77,90.6,https://sg.tips/e/617207
-2026-12-21T02:41:04Z,30,NFL,football,314,5,fromcatopa,Kalshi,142,127,89.4,https://sg.tips/e/616591
-2026-12-21T02:41:04Z,30,NFL,football,314,6,tonytails,Kalshi,133,117,88,https://sg.tips/e/611449
-2026-12-21T02:41:04Z,30,NFL,football,314,7,alexxxinwondrland,Kalshi,38,33,86.8,https://sg.tips/e/616267
-2026-12-21T02:41:04Z,30,NFL,football,314,8,cheap.cloud,Kalshi,237,199,84,https://sg.tips/e/1077
-2026-12-21T02:41:04Z,30,NFL,football,314,9,cm99,Kalshi,25,21,84,https://sg.tips/e/616421
-2026-12-21T02:41:04Z,30,NFL,football,314,10,sum.will,Kalshi,25,21,84,https://sg.tips/e/617164
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,1,thesportsinvestor,Kalshi,272,272,100,https://sg.tips/e/617207
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,2,anonymous wallet,SX,27,27,100,https://sg.tips/e/618084
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,3,jetgrinder6000,Kalshi,114,113,99.1,https://sg.tips/e/616715
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,4,hard.shade,Kalshi,56,55,98.2,https://sg.tips/e/610516
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,5,cartertuck,Kalshi,55,52,94.5,https://sg.tips/e/616389
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,6,cm99,Kalshi,75,70,93.3,https://sg.tips/e/616421
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,7,pGETDATp,Kalshi,113,105,92.9,https://sg.tips/e/608139
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,8,fromcatopa,Kalshi,128,117,91.4,https://sg.tips/e/616591
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,9,jersey.george,Kalshi,31,28,90.3,https://sg.tips/e/607688
-2026-12-21T02:41:04Z,30,Men's College Basketball,basketball,298,10,promopete,Kalshi,139,121,87.1,https://sg.tips/e/616997
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,1,triunfo.l,Polymarket,306,306,100,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,2,Hard-Ironclad,Polymarket,99,99,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,3,Sam.Rothstein,Polymarket,28,28,100,https://sg.tips/e/2678
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,4,Jontheone,Polymarket,26,26,100,https://sg.tips/e/603080
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,5,anonymous wallet,Polymarket,22,22,100,https://sg.tips/e/611873
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,6,(name withheld),Polymarket,60,59,98.3,https://sg.tips/e/600419
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,7,promoterr,Polymarket,59,58,98.3,https://sg.tips/e/612829
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,8,hamster0601,Polymarket,139,136,97.8,https://sg.tips/e/606341
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,9,anonymous wallet,SX,20,19,95,https://sg.tips/e/613489
-2026-12-21T02:41:04Z,30,Serie A,soccer,272,10,anonymous wallet,SX,73,69,94.5,https://sg.tips/e/608306
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,1,triunfo.l,Polymarket,192,192,100,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,2,hamster0601,Polymarket,48,48,100,https://sg.tips/e/606341
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,3,anonymous wallet,SX,36,36,100,https://sg.tips/e/608476
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,4,anonymous wallet,SX,30,30,100,https://sg.tips/e/601070
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,5,anonymous wallet,SX,25,25,100,https://sg.tips/e/18500632
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,6,Ereviz.eth,Polymarket,21,21,100,https://sg.tips/e/601521
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,7,d008,Polymarket,20,20,100,https://sg.tips/e/602669
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,8,willp21,Kalshi,20,20,100,https://sg.tips/e/617301
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,9,Hard-Ironclad,Polymarket,288,278,96.5,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Bundesliga,soccer,169,10,Zpdl,Polymarket,109,105,96.3,https://sg.tips/e/605365
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,1,Jordanomar,Polymarket,36,36,100,https://sg.tips/e/604677
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,2,Masculine-Ticket,Polymarket,29,29,100,https://sg.tips/e/600028
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,3,Paulosf,Polymarket,24,24,100,https://sg.tips/e/604378
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,4,ztao,Polymarket,23,23,100,https://sg.tips/e/601075
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,5,roymanaez,Polymarket,23,23,100,https://sg.tips/e/612371
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,6,Bomver,Polymarket,22,22,100,https://sg.tips/e/2359
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,7,Hard-Ironclad,Polymarket,163,157,96.3,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,8,samoel97,Polymarket,59,56,94.9,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,9,Epikur369,Polymarket,34,31,91.2,https://sg.tips/e/600012
-2026-12-21T02:41:04Z,30,UEFA Europa League,soccer,136,10,anonymous wallet,SX,43,39,90.7,https://sg.tips/e/615428
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,1,anonymous wallet,SX,52,52,100,https://sg.tips/e/608306
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,2,Hard-Ironclad,Polymarket,43,43,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,3,SkyCapital71,Polymarket,25,25,100,https://sg.tips/e/605406
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,4,Arbout,Polymarket,22,22,100,https://sg.tips/e/605291
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,5,anonymous wallet,Polymarket,21,21,100,https://sg.tips/e/605018
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,6,Passionate-Minorleague,Polymarket,25,24,96,https://sg.tips/e/600156
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,7,jerocotella,Polymarket,55,52,94.5,https://sg.tips/e/612711
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,8,alexxxinwondrland,Kalshi,30,28,93.3,https://sg.tips/e/616267
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,9,work.fur,Kalshi,41,38,92.7,https://sg.tips/e/2296
-2026-12-21T02:41:04Z,30,Saudi Professional League,soccer,131,10,Maximus374,Polymarket,25,23,92,https://sg.tips/e/606782
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,1,triunfo.l,Polymarket,142,142,100,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,2,Fabulous-Mukluk-Convert,Polymarket,45,45,100,https://sg.tips/e/611755
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,3,HyperwellNerdZ,Polymarket,22,22,100,https://sg.tips/e/605493
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,4,sueby03,Kalshi,27,26,96.3,https://sg.tips/e/617160
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,5,Epikur369,Polymarket,24,23,95.8,https://sg.tips/e/600012
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,6,anonymous wallet,SX,23,22,95.7,https://sg.tips/e/608321
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,7,Welcome-Savannah,Polymarket,35,33,94.3,https://sg.tips/e/3538
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,8,(name withheld),Polymarket,105,96,91.4,https://sg.tips/e/611956
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,9,shot.leave,Kalshi,45,41,91.1,https://sg.tips/e/617096
-2026-12-21T02:41:04Z,30,Liga MX,soccer,128,10,anonymous wallet,SX,21,19,90.5,https://sg.tips/e/608275
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,1,triunfo.l,Polymarket,139,139,100,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,2,Hard-Ironclad,Polymarket,69,69,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,3,anonymous wallet,SX,38,38,100,https://sg.tips/e/608476
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,4,samoel97,Polymarket,37,37,100,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,5,promoterr,Polymarket,22,22,100,https://sg.tips/e/612829
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,6,matsuka,Polymarket,55,53,96.4,https://sg.tips/e/611957
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,7,A.Ron,Kalshi,24,23,95.8,https://sg.tips/e/615899
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,8,Rawdy,Polymarket,44,42,95.5,https://sg.tips/e/3425
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,9,dajhthirteen,Polymarket,20,19,95,https://sg.tips/e/612088
-2026-12-21T02:41:04Z,30,Major League Soccer,soccer,127,10,ghtf,Polymarket,20,19,95,https://sg.tips/e/612651
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,1,doglover4571,Polymarket,84,84,100,https://sg.tips/e/176
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,2,Hard-Ironclad,Polymarket,70,70,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,3,anonymous wallet,Polymarket,27,27,100,https://sg.tips/e/3978
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,4,Diceman11,Polymarket,23,23,100,https://sg.tips/e/606990
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,5,promoterr,Polymarket,42,40,95.2,https://sg.tips/e/612829
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,6,anonymous wallet,Polymarket,116,110,94.8,https://sg.tips/e/601408
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,7,(name withheld),Polymarket,51,48,94.1,https://sg.tips/e/600419
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,8,matsuka,Polymarket,56,52,92.9,https://sg.tips/e/611957
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,9,famedray,Polymarket,32,28,87.5,https://sg.tips/e/608202
-2026-12-21T02:41:04Z,30,Ligue 1,soccer,112,10,poly0xd41,Polymarket,600,520,86.7,https://sg.tips/e/4039
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,1,Hard-Ironclad,Polymarket,285,285,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,2,samoel97,Polymarket,48,48,100,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,3,whyboy007,Polymarket,26,26,100,https://sg.tips/e/612265
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,4,(name withheld),Polymarket,91,85,93.4,https://sg.tips/e/611956
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,5,caspar1248,Polymarket,38,35,92.1,https://sg.tips/e/612773
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,6,Strt786,Polymarket,50,46,92,https://sg.tips/e/611759
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,7,WouldntYouWantToKnowWeatherBoy,Polymarket,25,23,92,https://sg.tips/e/605267
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,8,MrPompasticLoverShagy33.3,Kalshi,42,38,90.5,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,9,Epikur369,Polymarket,71,63,88.7,https://sg.tips/e/600012
-2026-12-21T02:41:04Z,30,UEFA Conference League,soccer,105,10,manvsrice42,Polymarket,159,139,87.4,https://sg.tips/e/606377
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,1,hamster0601,Polymarket,38,38,100,https://sg.tips/e/606341
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,2,Hard-Ironclad,Polymarket,511,506,99,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,3,tarzan.bh,Kalshi,86,81,94.2,https://sg.tips/e/2134
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,4,sueby03,Kalshi,27,25,92.6,https://sg.tips/e/617160
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,5,doador,Polymarket,21,19,90.5,https://sg.tips/e/606569
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,6,anonymous wallet,SX,21,19,90.5,https://sg.tips/e/5217759
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,7,nehemias.etmail,Kalshi,38,34,89.5,https://sg.tips/e/616916
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,8,Deficient-Alias,Polymarket,45,40,88.9,https://sg.tips/e/608211
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,9,nutildah,Polymarket,49,43,87.8,https://sg.tips/e/603132
-2026-12-21T02:41:04Z,30,J1 League,soccer,104,10,2HAE,Polymarket,48,42,87.5,https://sg.tips/e/606304
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,1,Epikur369,Polymarket,49,49,100,https://sg.tips/e/600012
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,2,lag123,Polymarket,28,28,100,https://sg.tips/e/601533
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,3,MrPompasticLoverShagy33.3,Kalshi,49,48,98,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,4,(name withheld),Polymarket,37,36,97.3,https://sg.tips/e/612834
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,5,Hard-Ironclad,Polymarket,88,82,93.2,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,6,bubulina,Polymarket,59,55,93.2,https://sg.tips/e/613253
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,7,Undisputa,Polymarket,72,66,91.7,https://sg.tips/e/612694
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,8,beautifulobsession,Polymarket,33,30,90.9,https://sg.tips/e/611704
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,9,ARTEM-DZYUBA,Polymarket,157,140,89.2,https://sg.tips/e/612453
-2026-12-21T02:41:04Z,30,Eredivisie,soccer,102,10,doador,Polymarket,47,41,87.2,https://sg.tips/e/606569
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,1,anonymous wallet,SX,50,50,100,https://sg.tips/e/608476
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,2,MrPompasticLoverShagy33.3,Kalshi,40,40,100,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,3,Hard-Ironclad,Polymarket,25,25,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,4,theZok1,Polymarket,22,22,100,https://sg.tips/e/613226
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,5,samoel97,Polymarket,57,56,98.2,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,6,ARTEM-DZYUBA,Polymarket,154,149,96.8,https://sg.tips/e/612453
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,7,alexxxinwondrland,Kalshi,68,65,95.6,https://sg.tips/e/616267
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,8,manvsrice42,Polymarket,88,79,89.8,https://sg.tips/e/606377
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,9,nehemias.etmail,Kalshi,37,33,89.2,https://sg.tips/e/616916
-2026-12-21T02:41:04Z,30,The Championship,soccer,95,10,Zpdl,Polymarket,30,26,86.7,https://sg.tips/e/605365
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,1,triunfo.l,Polymarket,123,123,100,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,2,T0th3m00n,Polymarket,31,31,100,https://sg.tips/e/612535
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,3,1Day100USD,Polymarket,30,30,100,https://sg.tips/e/613107
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,4,pgmusk,Polymarket,44,40,90.9,https://sg.tips/e/613327
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,5,nehemias.etmail,Kalshi,55,49,89.1,https://sg.tips/e/616916
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,6,alexxxinwondrland,Kalshi,33,29,87.9,https://sg.tips/e/616267
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,7,HardMoney666,Polymarket,55,48,87.3,https://sg.tips/e/602816
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,8,Strt786,Polymarket,44,38,86.4,https://sg.tips/e/611759
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,9,anonymous wallet,Polymarket,76,65,85.5,https://sg.tips/e/601408
-2026-12-21T02:41:04Z,30,AFC Champions League Elite,soccer,94,10,MrPompasticLoverShagy33.3,Kalshi,99,84,84.8,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,1,Bomver,Polymarket,55,55,100,https://sg.tips/e/2359
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,2,anonymous wallet,Polymarket,36,36,100,https://sg.tips/e/605982
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,3,ab-z,Polymarket,24,24,100,https://sg.tips/e/606873
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,4,tiago1878,Polymarket,21,21,100,https://sg.tips/e/612666
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,5,promoterr,Polymarket,20,20,100,https://sg.tips/e/612829
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,6,WorkerTrader,Kalshi,21,19,90.5,https://sg.tips/e/850
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,7,Hard-Ironclad,Polymarket,58,52,89.7,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,8,MrPompasticLoverShagy33.3,Kalshi,37,33,89.2,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,9,sc1pt0x,Polymarket,50,44,88,https://sg.tips/e/605870
-2026-12-21T02:41:04Z,30,Primeira Liga,soccer,89,10,poly0xd41,Polymarket,302,264,87.4,https://sg.tips/e/4039
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,1,Hard-Ironclad,Polymarket,26,26,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,2,MrPompasticLoverShagy33.3,Kalshi,80,78,97.5,https://sg.tips/e/696
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,3,Epikur369,Polymarket,38,36,94.7,https://sg.tips/e/600012
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,4,Rocky31,Polymarket,133,124,93.2,https://sg.tips/e/611802
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,5,triunfo.l,Polymarket,121,112,92.6,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,6,ARocky33,Polymarket,81,75,92.6,https://sg.tips/e/611632
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,7,(name withheld),Polymarket,248,229,92.3,https://sg.tips/e/611956
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,8,Strt786,Polymarket,22,20,90.9,https://sg.tips/e/611759
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,9,doglover4571,Polymarket,89,79,88.8,https://sg.tips/e/176
-2026-12-21T02:41:04Z,30,Brasileirão Série A,soccer,89,10,fraj0la,Polymarket,46,39,84.8,https://sg.tips/e/601670
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,1,Ereviz.eth,Polymarket,94,94,100,https://sg.tips/e/601521
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,2,anonymous wallet,Polymarket,85,85,100,https://sg.tips/e/611873
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,3,hamster0601,Polymarket,245,242,98.8,https://sg.tips/e/606341
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,4,d008,Polymarket,72,71,98.6,https://sg.tips/e/602669
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,5,triunfo.l,Polymarket,2039,2009,98.5,https://sg.tips/e/612674
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,6,Bomver,Polymarket,169,165,97.6,https://sg.tips/e/2359
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,7,Hard-Ironclad,Polymarket,4917,4789,97.4,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,8,SpartaPRO,Polymarket,56,54,96.4,https://sg.tips/e/612362
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,9,matsuka,Polymarket,193,185,95.9,https://sg.tips/e/611957
-2026-12-21T02:41:04Z,30,ALL soccer,soccer,1016,10,samoel97,Polymarket,425,400,94.1,https://sg.tips/e/613347
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,1,Hard-Ironclad,Polymarket,472,472,100,https://sg.tips/e/612937
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,2,Ereviz.eth,Polymarket,653,647,99.1,https://sg.tips/e/601521
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,3,Formal-Hygienic,Polymarket,218,214,98.2,https://sg.tips/e/611724
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,4,thesportsinvestor,Kalshi,472,455,96.4,https://sg.tips/e/617207
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,5,jetgrinder6000,Kalshi,304,293,96.4,https://sg.tips/e/616715
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,6,hard.shade,Kalshi,538,518,96.3,https://sg.tips/e/610516
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,7,yeagerist,Polymarket,357,342,95.8,https://sg.tips/e/611989
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,8,whynotchocolate,Polymarket,381,363,95.3,https://sg.tips/e/612553
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,9,cartertuck,Kalshi,55,52,94.5,https://sg.tips/e/616389
-2026-12-21T02:41:04Z,30,ALL basketball,basketball,470,10,jiangyingpeng,Polymarket,786,733,93.3,https://sg.tips/e/608200
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,1,yeagerist,Polymarket,154,154,100,https://sg.tips/e/611989
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,2,ARTEM-DZYUBA,Polymarket,3521,3511,99.7,https://sg.tips/e/612453
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,3,atredis,Polymarket,1380,1364,98.8,https://sg.tips/e/601526
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,4,khv183,Polymarket,7975,7845,98.4,https://sg.tips/e/612767
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,5,whynotchocolate,Polymarket,173,168,97.1,https://sg.tips/e/612553
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,6,asphyxia,Kalshi,373,360,96.5,https://sg.tips/e/609862
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,7,Known-Icing,Polymarket,138,126,91.3,https://sg.tips/e/613109
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,8,haluman,Polymarket,84,66,78.6,https://sg.tips/e/605050
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,9,AshHaykArs,Polymarket,226,172,76.1,https://sg.tips/e/613153
-2026-12-21T02:41:04Z,30,ALL esports,esports,113,10,Kvazarr,Polymarket,67,51,76.1,https://sg.tips/e/612375
-2026-12-21T02:41:04Z,30,ALL football,football,104,1,machiand,Kalshi,92,90,97.8,https://sg.tips/e/616832
-2026-12-21T02:41:04Z,30,ALL football,football,104,2,hard.shade,Kalshi,254,243,95.7,https://sg.tips/e/610516
-2026-12-21T02:41:04Z,30,ALL football,football,104,3,thesportsinvestor,Kalshi,85,77,90.6,https://sg.tips/e/617207
-2026-12-21T02:41:04Z,30,ALL football,football,104,4,fromcatopa,Kalshi,142,127,89.4,https://sg.tips/e/616591
-2026-12-21T02:41:04Z,30,ALL football,football,104,5,tonytails,Kalshi,133,117,88,https://sg.tips/e/611449
-2026-12-21T02:41:04Z,30,ALL football,football,104,6,cheap.cloud,Kalshi,237,199,84,https://sg.tips/e/1077
-2026-12-21T02:41:04Z,30,ALL football,football,104,7,pogoburger,Kalshi,62,50,80.6,https://sg.tips/e/616979
-2026-12-21T02:41:04Z,30,ALL football,football,104,8,tarzan.bh,Kalshi,147,109,74.1,https://sg.tips/e/2134
-2026-12-21T02:41:04Z,30,ALL football,football,104,9,ippeiarbs,Kalshi,153,113,73.9,https://sg.tips/e/1472
-2026-12-21T02:41:04Z,30,ALL football,football,104,10,chadwick1,Kalshi,1691,1246,73.7,https://sg.tips/e/613546
+2026-12-28T02:41:04Z,30,NBA,basketball,603,1,Fumbling-Affect,Polymarket,22,22,100,https://sg.tips/e/606154
+2026-12-28T02:41:04Z,30,NBA,basketball,603,2,BABELCONSTEL,Polymarket,21,21,100,https://sg.tips/e/601378
+2026-12-28T02:41:04Z,30,NBA,basketball,603,3,45yhuig,Polymarket,20,20,100,https://sg.tips/e/2682
+2026-12-28T02:41:04Z,30,NBA,basketball,603,4,ARTEM-DZYUBA,Polymarket,333,331,99.4,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,NBA,basketball,603,5,Hard-Ironclad,Polymarket,510,506,99.2,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,NBA,basketball,603,6,Ereviz.eth,Polymarket,662,652,98.5,https://sg.tips/e/601521
+2026-12-28T02:41:04Z,30,NBA,basketball,603,7,Formal-Hygienic,Polymarket,170,165,97.1,https://sg.tips/e/611724
+2026-12-28T02:41:04Z,30,NBA,basketball,603,8,machiand,Kalshi,29,28,96.6,https://sg.tips/e/616832
+2026-12-28T02:41:04Z,30,NBA,basketball,603,9,hard.shade,Kalshi,400,384,96,https://sg.tips/e/610516
+2026-12-28T02:41:04Z,30,NBA,basketball,603,10,whynotchocolate,Polymarket,170,163,95.9,https://sg.tips/e/612553
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,1,Ereviz.eth,Polymarket,65,65,100,https://sg.tips/e/601521
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,2,Drexxor,Polymarket,31,31,100,https://sg.tips/e/611900
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,3,leandroj,Polymarket,29,29,100,https://sg.tips/e/612139
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,4,anonymous wallet,Polymarket,25,25,100,https://sg.tips/e/611873
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,5,Potable-Shoat,Polymarket,20,20,100,https://sg.tips/e/612309
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,6,triunfo.l,Polymarket,402,399,99.3,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,7,Hard-Ironclad,Polymarket,129,123,95.3,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,8,ratte,Polymarket,20,19,95,https://sg.tips/e/612398
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,9,chadwick1,Kalshi,231,219,94.8,https://sg.tips/e/613546
+2026-12-28T02:41:04Z,30,Premier League,soccer,349,10,bubulina,Polymarket,75,71,94.7,https://sg.tips/e/613253
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,1,anonymous wallet,SX,60,60,100,https://sg.tips/e/608476
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,2,bubulina,Polymarket,49,49,100,https://sg.tips/e/613253
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,3,rvn017,Polymarket,30,30,100,https://sg.tips/e/600387
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,4,anonymous wallet,SX,26,26,100,https://sg.tips/e/22975702
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,5,Sam.Rothstein,Polymarket,25,25,100,https://sg.tips/e/2678
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,6,FaustianBargain,Polymarket,25,25,100,https://sg.tips/e/606049
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,7,CoffeeDespiser,Polymarket,24,24,100,https://sg.tips/e/606065
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,8,ginolle,Polymarket,24,24,100,https://sg.tips/e/613165
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,9,ztao,Polymarket,23,23,100,https://sg.tips/e/601075
+2026-12-28T02:41:04Z,30,La Liga,soccer,317,10,(name withheld),Polymarket,21,21,100,https://sg.tips/e/601663
+2026-12-28T02:41:04Z,30,NFL,football,305,1,machiand,Kalshi,86,85,98.8,https://sg.tips/e/616832
+2026-12-28T02:41:04Z,30,NFL,football,305,2,hard.shade,Kalshi,247,238,96.4,https://sg.tips/e/610516
+2026-12-28T02:41:04Z,30,NFL,football,305,3,thesportsinvestor,Kalshi,91,84,92.3,https://sg.tips/e/617207
+2026-12-28T02:41:04Z,30,NFL,football,305,4,MustangCougar9240,Kalshi,22,20,90.9,https://sg.tips/e/10580214
+2026-12-28T02:41:04Z,30,NFL,football,305,5,BitcoinTradingChallenge,Kalshi,21,19,90.5,https://sg.tips/e/10579728
+2026-12-28T02:41:04Z,30,NFL,football,305,6,fromcatopa,Kalshi,114,101,88.6,https://sg.tips/e/616591
+2026-12-28T02:41:04Z,30,NFL,football,305,7,tonytails,Kalshi,100,86,86,https://sg.tips/e/611449
+2026-12-28T02:41:04Z,30,NFL,football,305,8,cm99,Kalshi,21,18,85.7,https://sg.tips/e/616421
+2026-12-28T02:41:04Z,30,NFL,football,305,9,upcomingnome,Kalshi,27,23,85.2,https://sg.tips/e/609170
+2026-12-28T02:41:04Z,30,NFL,football,305,10,ippeiarbs,Kalshi,112,93,83,https://sg.tips/e/1472
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,1,thesportsinvestor,Kalshi,234,234,100,https://sg.tips/e/617207
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,2,hard.shade,Kalshi,24,24,100,https://sg.tips/e/610516
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,3,anonymous wallet,SX,21,21,100,https://sg.tips/e/618084
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,4,jetgrinder6000,Kalshi,94,93,98.9,https://sg.tips/e/616715
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,5,upcomingnome,Kalshi,35,33,94.3,https://sg.tips/e/609170
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,6,cm99,Kalshi,51,47,92.2,https://sg.tips/e/616421
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,7,pGETDATp,Kalshi,134,123,91.8,https://sg.tips/e/608139
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,8,cartertuck,Kalshi,46,42,91.3,https://sg.tips/e/616389
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,9,tarzan.bh,Kalshi,119,106,89.1,https://sg.tips/e/2134
+2026-12-28T02:41:04Z,30,Men's College Basketball,basketball,254,10,fromcatopa,Kalshi,78,69,88.5,https://sg.tips/e/616591
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,1,triunfo.l,Polymarket,252,252,100,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,2,Hard-Ironclad,Polymarket,93,93,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,3,Sam.Rothstein,Polymarket,28,28,100,https://sg.tips/e/2678
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,4,Jontheone,Polymarket,26,26,100,https://sg.tips/e/603080
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,5,anonymous wallet,Polymarket,23,23,100,https://sg.tips/e/604963
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,6,(name withheld),Polymarket,21,21,100,https://sg.tips/e/600419
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,7,hamster0601,Polymarket,138,135,97.8,https://sg.tips/e/606341
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,8,promoterr,Polymarket,53,51,96.2,https://sg.tips/e/612829
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,9,anonymous wallet,SX,20,19,95,https://sg.tips/e/613489
+2026-12-28T02:41:04Z,30,Serie A,soccer,245,10,anonymous wallet,SX,73,69,94.5,https://sg.tips/e/608306
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,1,matsuka,Polymarket,40,40,100,https://sg.tips/e/611957
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,2,samoel97,Polymarket,30,30,100,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,3,neider21,Polymarket,27,27,100,https://sg.tips/e/612550
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,4,S-Works,Polymarket,26,26,100,https://sg.tips/e/606084
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,5,Dennissimo,Polymarket,23,23,100,https://sg.tips/e/604925
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,6,Hard-Ironclad,Polymarket,124,118,95.2,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,7,triunfo.l,Polymarket,142,133,93.7,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,8,anonymous wallet,SX,27,25,92.6,https://sg.tips/e/613489
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,9,MartyMcFox,Polymarket,25,23,92,https://sg.tips/e/94
+2026-12-28T02:41:04Z,30,UEFA Champions League,soccer,183,10,ARTEM-DZYUBA,Polymarket,153,140,91.5,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,1,triunfo.l,Polymarket,174,174,100,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,2,Epikur369,Polymarket,84,84,100,https://sg.tips/e/600012
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,3,hamster0601,Polymarket,48,48,100,https://sg.tips/e/606341
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,4,anonymous wallet,SX,36,36,100,https://sg.tips/e/608476
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,5,anonymous wallet,SX,30,30,100,https://sg.tips/e/601070
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,6,anonymous wallet,SX,25,25,100,https://sg.tips/e/18500632
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,7,willp21,Kalshi,20,20,100,https://sg.tips/e/617301
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,8,Enraged-Youth,Polymarket,102,99,97.1,https://sg.tips/e/4028
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,9,Zpdl,Polymarket,107,103,96.3,https://sg.tips/e/605365
+2026-12-28T02:41:04Z,30,Bundesliga,soccer,148,10,jiangyingpeng,Polymarket,22,21,95.5,https://sg.tips/e/608200
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,1,anonymous wallet,SX,52,52,100,https://sg.tips/e/608306
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,2,Hard-Ironclad,Polymarket,49,49,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,3,anonymous wallet,Polymarket,21,21,100,https://sg.tips/e/605018
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,4,jerocotella,Polymarket,53,50,94.3,https://sg.tips/e/612711
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,5,alexxxinwondrland,Kalshi,32,30,93.8,https://sg.tips/e/616267
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,6,MarlaSinger1999,Polymarket,47,44,93.6,https://sg.tips/e/171
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,7,work.fur,Kalshi,39,35,89.7,https://sg.tips/e/2296
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,8,littlebay,Polymarket,34,30,88.2,https://sg.tips/e/612031
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,9,MrPompasticLoverShagy33.3,Kalshi,235,207,88.1,https://sg.tips/e/696
+2026-12-28T02:41:04Z,30,Saudi Professional League,soccer,134,10,ARTEM-DZYUBA,Polymarket,154,134,87,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,1,Bomver,Polymarket,58,58,100,https://sg.tips/e/2359
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,2,Seenu232,Polymarket,28,28,100,https://sg.tips/e/605698
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,3,M123888,Polymarket,26,26,100,https://sg.tips/e/604859
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,4,ab-z,Polymarket,24,24,100,https://sg.tips/e/606873
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,5,promoterr,Polymarket,24,24,100,https://sg.tips/e/612829
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,6,anonymous wallet,SX,23,23,100,https://sg.tips/e/615373
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,7,anonymous wallet,SX,23,23,100,https://sg.tips/e/21645692
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,8,tiago1878,Polymarket,21,21,100,https://sg.tips/e/612666
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,9,Starch,Polymarket,28,27,96.4,https://sg.tips/e/602889
+2026-12-28T02:41:04Z,30,Primeira Liga,soccer,128,10,anonymous wallet,Polymarket,64,59,92.2,https://sg.tips/e/605982
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,1,hamster0601,Polymarket,85,85,100,https://sg.tips/e/606341
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,2,anonymous wallet,SX,50,50,100,https://sg.tips/e/608476
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,3,alexxxinwondrland,Kalshi,39,39,100,https://sg.tips/e/616267
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,4,Hard-Ironclad,Polymarket,27,27,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,5,samoel97,Polymarket,74,73,98.6,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,6,ARTEM-DZYUBA,Polymarket,157,152,96.8,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,7,manvsrice42,Polymarket,67,61,91,https://sg.tips/e/606377
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,8,theZok1,Polymarket,27,24,88.9,https://sg.tips/e/613226
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,9,nehemias.etmail,Kalshi,33,29,87.9,https://sg.tips/e/616916
+2026-12-28T02:41:04Z,30,The Championship,soccer,95,10,Rocky31,Polymarket,120,105,87.5,https://sg.tips/e/611802
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,1,Epikur369,Polymarket,40,40,100,https://sg.tips/e/600012
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,2,lag123,Polymarket,28,28,100,https://sg.tips/e/601533
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,3,anonymous wallet,SX,27,27,100,https://sg.tips/e/21645692
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,4,MrPompasticLoverShagy33.3,Kalshi,44,42,95.5,https://sg.tips/e/696
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,5,bubulina,Polymarket,59,56,94.9,https://sg.tips/e/613253
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,6,Hard-Ironclad,Polymarket,69,63,91.3,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,7,doador,Polymarket,22,20,90.9,https://sg.tips/e/606569
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,8,ARTEM-DZYUBA,Polymarket,148,132,89.2,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,9,Undisputa,Polymarket,50,44,88,https://sg.tips/e/612694
+2026-12-28T02:41:04Z,30,Eredivisie,soccer,90,10,anonymous wallet,SX,22,19,86.4,https://sg.tips/e/615428
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,1,doglover4571,Polymarket,84,84,100,https://sg.tips/e/176
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,2,Hard-Ironclad,Polymarket,43,43,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,3,Diceman11,Polymarket,23,23,100,https://sg.tips/e/606990
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,4,anonymous wallet,Polymarket,109,105,96.3,https://sg.tips/e/601408
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,5,matsuka,Polymarket,54,50,92.6,https://sg.tips/e/611957
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,6,(name withheld),Polymarket,29,26,89.7,https://sg.tips/e/600419
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,7,poly0xd41,Polymarket,454,403,88.8,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,8,anonymous wallet,SX,35,31,88.6,https://sg.tips/e/615373
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,9,ARTEM-DZYUBA,Polymarket,148,130,87.8,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Ligue 1,soccer,86,10,MrPompasticLoverShagy33.3,Kalshi,32,28,87.5,https://sg.tips/e/696
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,1,hamster0601,Polymarket,33,33,100,https://sg.tips/e/606341
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,2,Hard-Ironclad,Polymarket,375,374,99.7,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,3,sueby03,Kalshi,28,26,92.9,https://sg.tips/e/617160
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,4,tarzan.bh,Kalshi,87,80,92,https://sg.tips/e/2134
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,5,Deficient-Alias,Polymarket,24,22,91.7,https://sg.tips/e/608211
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,6,nutildah,Polymarket,46,41,89.1,https://sg.tips/e/603132
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,7,qrup,Polymarket,70,61,87.1,https://sg.tips/e/613288
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,8,greenlight7,Kalshi,23,20,87,https://sg.tips/e/616623
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,9,Strt786,Polymarket,44,38,86.4,https://sg.tips/e/611759
+2026-12-28T02:41:04Z,30,J1 League,soccer,85,10,poly0xd41,Polymarket,72,61,84.7,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,1,triunfo.l,Polymarket,101,101,100,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,2,Hard-Ironclad,Polymarket,48,48,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,3,anonymous wallet,SX,38,38,100,https://sg.tips/e/608476
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,4,nehemias.etmail,Kalshi,32,32,100,https://sg.tips/e/616916
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,5,promoterr,Polymarket,22,22,100,https://sg.tips/e/612829
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,6,samoel97,Polymarket,22,22,100,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,7,matsuka,Polymarket,20,19,95,https://sg.tips/e/611957
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,8,MrPompasticLoverShagy33.3,Kalshi,96,90,93.8,https://sg.tips/e/696
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,9,anonymous wallet,SX,49,45,91.8,https://sg.tips/e/4084
+2026-12-28T02:41:04Z,30,Major League Soccer,soccer,81,10,User7429,Polymarket,65,57,87.7,https://sg.tips/e/187
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,1,Hard-Ironclad,Polymarket,208,208,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,2,samoel97,Polymarket,29,29,100,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,3,whyboy007,Polymarket,26,26,100,https://sg.tips/e/612265
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,4,(name withheld),Polymarket,81,76,93.8,https://sg.tips/e/611956
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,5,manvsrice42,Polymarket,109,101,92.7,https://sg.tips/e/606377
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,6,(name withheld),Polymarket,33,30,90.9,https://sg.tips/e/612834
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,7,alexxxinwondrland,Kalshi,20,18,90,https://sg.tips/e/616267
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,8,Strt786,Polymarket,38,34,89.5,https://sg.tips/e/611759
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,9,ARTEM-DZYUBA,Polymarket,144,127,88.2,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,UEFA Conference League,soccer,76,10,Vigilant-Environment,Polymarket,56,49,87.5,https://sg.tips/e/3252
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,1,MrPompasticLoverShagy33.3,Kalshi,27,26,96.3,https://sg.tips/e/696
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,2,Hard-Ironclad,Polymarket,124,118,95.2,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,3,ARTEM-DZYUBA,Polymarket,83,78,94,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,4,Remorseful-Alpenhorn,Polymarket,28,26,92.9,https://sg.tips/e/613197
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,5,poly0xd41,Polymarket,206,181,87.9,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,6,tarzan.bh,Kalshi,49,43,87.8,https://sg.tips/e/2134
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,7,bubulina,Polymarket,124,108,87.1,https://sg.tips/e/613253
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,8,anonymous wallet,SX,23,20,87,https://sg.tips/e/12785282
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,9,sueby03,Kalshi,37,32,86.5,https://sg.tips/e/617160
+2026-12-28T02:41:04Z,30,A League Soccer,soccer,75,10,anonymous wallet,Polymarket,20,17,85,https://sg.tips/e/3595
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,1,Hard-Ironclad,Polymarket,88,88,100,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,2,samoel97,Polymarket,30,30,100,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,3,Jordanomar,Polymarket,28,28,100,https://sg.tips/e/604677
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,4,anonymous wallet,SX,29,27,93.1,https://sg.tips/e/615428
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,5,ARTEM-DZYUBA,Polymarket,92,81,88,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,6,alexxxinwondrland,Kalshi,51,44,86.3,https://sg.tips/e/616267
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,7,poly0xd41,Polymarket,338,282,83.4,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,8,(name withheld),Polymarket,139,114,82,https://sg.tips/e/611956
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,9,work.fur,Kalshi,25,20,80,https://sg.tips/e/2296
+2026-12-28T02:41:04Z,30,UEFA Europa League,soccer,73,10,anonymous wallet,SX,34,27,79.4,https://sg.tips/e/617630
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,1,Potable-Shoat,Polymarket,20,20,100,https://sg.tips/e/612309
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,2,Hard-Ironclad,Polymarket,259,248,95.8,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,3,anonymous wallet,SX,39,37,94.9,https://sg.tips/e/604632
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,4,poly0xd41,Polymarket,474,411,86.7,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,5,ARTEM-DZYUBA,Polymarket,174,148,85.1,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,6,johannsi19,Polymarket,78,66,84.6,https://sg.tips/e/612901
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,7,anonymous wallet,SX,32,27,84.4,https://sg.tips/e/5217759
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,8,qrup,Polymarket,134,113,84.3,https://sg.tips/e/613288
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,9,(name withheld),Polymarket,272,222,81.6,https://sg.tips/e/611956
+2026-12-28T02:41:04Z,30,Bundesliga 2,soccer,71,10,Rocky31,Polymarket,90,70,77.8,https://sg.tips/e/611802
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,1,goldisoverrated,Polymarket,26,26,100,https://sg.tips/e/602788
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,2,Hard-Ironclad,Polymarket,365,364,99.7,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,3,anonymous wallet,SX,25,23,92,https://sg.tips/e/22975702
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,4,poly0xd41,Polymarket,288,253,87.8,https://sg.tips/e/4039
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,5,(name withheld),Polymarket,212,185,87.3,https://sg.tips/e/611956
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,6,Maizuqiu,Polymarket,48,41,85.4,https://sg.tips/e/600026
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,7,sc1pt0x,Polymarket,41,35,85.4,https://sg.tips/e/605870
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,8,ARTEM-DZYUBA,Polymarket,188,160,85.1,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,9,doglover4571,Polymarket,65,54,83.1,https://sg.tips/e/176
+2026-12-28T02:41:04Z,30,Serie B,soccer,70,10,dentleightadman,Polymarket,35,29,82.9,https://sg.tips/e/3760
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,1,Bomver,Polymarket,116,116,100,https://sg.tips/e/2359
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,2,Ereviz.eth,Polymarket,83,83,100,https://sg.tips/e/601521
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,3,anonymous wallet,Polymarket,61,61,100,https://sg.tips/e/611873
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,4,triunfo.l,Polymarket,1624,1594,98.2,https://sg.tips/e/612674
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,5,Hard-Ironclad,Polymarket,3669,3559,97,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,6,hamster0601,Polymarket,440,425,96.6,https://sg.tips/e/606341
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,7,Sam.Rothstein,Polymarket,63,60,95.2,https://sg.tips/e/2678
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,8,matsuka,Polymarket,122,116,95.1,https://sg.tips/e/611957
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,9,samoel97,Polymarket,354,328,92.7,https://sg.tips/e/613347
+2026-12-28T02:41:04Z,30,ALL soccer,soccer,908,10,chadwick1,Kalshi,249,230,92.4,https://sg.tips/e/613546
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,1,Hard-Ironclad,Polymarket,510,506,99.2,https://sg.tips/e/612937
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,2,Ereviz.eth,Polymarket,662,652,98.5,https://sg.tips/e/601521
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,3,Formal-Hygienic,Polymarket,170,165,97.1,https://sg.tips/e/611724
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,4,thesportsinvestor,Kalshi,480,463,96.5,https://sg.tips/e/617207
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,5,hard.shade,Kalshi,436,420,96.3,https://sg.tips/e/610516
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,6,whynotchocolate,Polymarket,170,163,95.9,https://sg.tips/e/612553
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,7,jetgrinder6000,Kalshi,265,252,95.1,https://sg.tips/e/616715
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,8,yeagerist,Polymarket,153,145,94.8,https://sg.tips/e/611989
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,9,Epikur369,Polymarket,532,495,93,https://sg.tips/e/600012
+2026-12-28T02:41:04Z,30,ALL basketball,basketball,443,10,jiangyingpeng,Polymarket,1867,1722,92.2,https://sg.tips/e/608200
+2026-12-28T02:41:04Z,30,ALL football,football,109,1,machiand,Kalshi,86,85,98.8,https://sg.tips/e/616832
+2026-12-28T02:41:04Z,30,ALL football,football,109,2,hard.shade,Kalshi,247,238,96.4,https://sg.tips/e/610516
+2026-12-28T02:41:04Z,30,ALL football,football,109,3,thesportsinvestor,Kalshi,91,84,92.3,https://sg.tips/e/617207
+2026-12-28T02:41:04Z,30,ALL football,football,109,4,fromcatopa,Kalshi,114,101,88.6,https://sg.tips/e/616591
+2026-12-28T02:41:04Z,30,ALL football,football,109,5,tonytails,Kalshi,100,86,86,https://sg.tips/e/611449
+2026-12-28T02:41:04Z,30,ALL football,football,109,6,ippeiarbs,Kalshi,112,93,83,https://sg.tips/e/1472
+2026-12-28T02:41:04Z,30,ALL football,football,109,7,A.Ron,Kalshi,55,45,81.8,https://sg.tips/e/615899
+2026-12-28T02:41:04Z,30,ALL football,football,109,8,pogoburger,Kalshi,88,70,79.5,https://sg.tips/e/616979
+2026-12-28T02:41:04Z,30,ALL football,football,109,9,cheap.cloud,Kalshi,140,109,77.9,https://sg.tips/e/1077
+2026-12-28T02:41:04Z,30,ALL football,football,109,10,tarzan.bh,Kalshi,110,82,74.5,https://sg.tips/e/2134
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,1,yeagerist,Polymarket,75,75,100,https://sg.tips/e/611989
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,2,ARTEM-DZYUBA,Polymarket,2978,2965,99.6,https://sg.tips/e/612453
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,3,atredis,Polymarket,935,928,99.3,https://sg.tips/e/601526
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,4,khv183,Polymarket,7016,6886,98.1,https://sg.tips/e/612767
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,5,asphyxia,Kalshi,177,171,96.6,https://sg.tips/e/609862
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,6,whynotchocolate,Polymarket,90,85,94.4,https://sg.tips/e/612553
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,7,Known-Icing,Polymarket,111,95,85.6,https://sg.tips/e/613109
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,8,haluman,Polymarket,101,84,83.2,https://sg.tips/e/605050
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,9,Ambitious-Spat,Polymarket,95,75,78.9,https://sg.tips/e/613399
+2026-12-28T02:41:04Z,30,ALL esports,esports,108,10,Doc34,Polymarket,130,101,77.7,https://sg.tips/e/612754
